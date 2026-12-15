@@ -1,0 +1,282 @@
+{
+  "n_users": 120000,
+  "n_control": 59874,
+  "n_treatment": 60126,
+  "srm_p_value": 0.4669433903709256,
+  "pre_period_balance": {
+    "metric": "pre_period_spend",
+    "control_mean": 13.257083041052876,
+    "treatment_mean": 13.807430229850647,
+    "abs_diff": 0.5503471887977707,
+    "rel_lift": 0.04151344508392414,
+    "ci_low": -0.06444061541981272,
+    "ci_high": 1.165134993015354,
+    "p_value": 0.07934008512041965,
+    "method": "Welch t-test",
+    "significant": false
+  },
+  "lift_by_entry_week": {
+    "week_1": {
+      "metric": "conversion",
+      "control_mean": 0.0877216282621688,
+      "treatment_mean": 0.1101483915944627,
+      "abs_diff": 0.022426763332293903,
+      "rel_lift": 0.25565831114384097,
+      "ci_low": 0.017661611517712512,
+      "ci_high": 0.027191915146875294,
+      "p_value": 3.0322629154260435e-20,
+      "method": "z-test",
+      "significant": true
+    },
+    "week_2": {
+      "metric": "conversion",
+      "control_mean": 0.08428552224761393,
+      "treatment_mean": 0.09665700096657001,
+      "abs_diff": 0.01237147871895608,
+      "rel_lift": 0.14678059041517427,
+      "ci_low": 0.007773283775530419,
+      "ci_high": 0.01696967366238174,
+      "p_value": 1.3588215512469514e-07,
+      "method": "z-test",
+      "significant": true
+    }
+  },
+  "conversion": {
+    "metric": "conversion",
+    "control_mean": 0.08601396265490864,
+    "treatment_mean": 0.10341615939859627,
+    "abs_diff": 0.017402196743687634,
+    "rel_lift": 0.20231827724884532,
+    "ci_low": 0.014090418665490993,
+    "ci_high": 0.020713974821884275,
+    "p_value": 7.611264353413464e-25,
+    "method": "z-test",
+    "significant": true
+  },
+  "revenue_per_user": {
+    "metric": "revenue_per_user",
+    "control_mean": 10.74609613521729,
+    "treatment_mean": 12.503839104547117,
+    "abs_diff": 1.7577429693298274,
+    "rel_lift": 0.16357037450738246,
+    "ci_low": 1.181155025819994,
+    "ci_high": 2.3343309128396608,
+    "p_value": 2.3065200868936343e-09,
+    "method": "Welch t-test",
+    "significant": true
+  },
+  "revenue_per_user_cuped": {
+    "metric": "revenue_per_user",
+    "control_mean": 10.829511216975707,
+    "treatment_mean": 12.420773631952843,
+    "abs_diff": 1.5912624149771357,
+    "rel_lift": 0.14693760254689667,
+    "ci_low": 1.0454641505454227,
+    "ci_high": 2.1370606794088487,
+    "p_value": 1.1042446687896184e-08,
+    "method": "CUPED + Welch t-test",
+    "significant": true
+  },
+  "cuped_variance_reduction": 0.10399628435469299,
+  "aov": {
+    "rel_lift": -0.020874960774270868,
+    "ci_low": -0.043837042722066816,
+    "ci_high": 0.0022628684170388595
+  },
+  "sample_size_per_arm_for_5pct_mde": 68228,
+  "sample_size_per_arm_for_10pct_mde": 17431,
+  "segments_device": [
+    {
+      "device": "tablet",
+      "users": 8458,
+      "control_mean": 0.08902642228040943,
+      "treatment_mean": 0.1226215644820296,
+      "abs_diff": 0.03359514220162017,
+      "rel_lift": 0.3773614769759528,
+      "ci_low": 0.020509140318541327,
+      "ci_high": 0.04668114408469902,
+      "p_value": 5.17884135232827e-07,
+      "significant_fdr": true
+    },
+    {
+      "device": "mobile",
+      "users": 65956,
+      "control_mean": 0.0763049764115051,
+      "treatment_mean": 0.09362254916769885,
+      "abs_diff": 0.01731757275619375,
+      "rel_lift": 0.2269520753509157,
+      "ci_low": 0.013064473699812664,
+      "ci_high": 0.021570671812574833,
+      "p_value": 1.5375539082796435e-15,
+      "significant_fdr": true
+    },
+    {
+      "device": "desktop",
+      "users": 45586,
+      "control_mean": 0.09943903935489526,
+      "treatment_mean": 0.11406359803232607,
+      "abs_diff": 0.014624558677430816,
+      "rel_lift": 0.14707059493240032,
+      "ci_low": 0.008956582758323606,
+      "ci_high": 0.020292534596538025,
+      "p_value": 4.2806977850140977e-07,
+      "significant_fdr": true
+    }
+  ],
+  "segments_new_user": [
+    {
+      "is_new_user": false,
+      "users": 77870,
+      "control_mean": 0.10021910039953602,
+      "treatment_mean": 0.11790147152911068,
+      "abs_diff": 0.01768237112957466,
+      "rel_lift": 0.17643713682403522,
+      "ci_low": 0.01330591152846404,
+      "ci_high": 0.022058830730685278,
+      "p_value": 2.4984306349810126e-15,
+      "significant_fdr": true
+    },
+    {
+      "is_new_user": true,
+      "users": 42130,
+      "control_mean": 0.059870012808956784,
+      "treatment_mean": 0.07652843095339888,
+      "abs_diff": 0.0166584181444421,
+      "rel_lift": 0.2782431030639421,
+      "ci_low": 0.011846559508886908,
+      "ci_high": 0.02147027677999729,
+      "p_value": 1.1843759580763547e-11,
+      "significant_fdr": true
+    }
+  ],
+  "segments_country": [
+    {
+      "country": "IE",
+      "users": 9540,
+      "control_mean": 0.08342022940563086,
+      "treatment_mean": 0.10495258166491044,
+      "abs_diff": 0.021532352259279575,
+      "rel_lift": 0.2581190727081139,
+      "ci_low": 0.009814585070895596,
+      "ci_high": 0.033250119447663554,
+      "p_value": 0.00031689795103061907,
+      "significant_fdr": true
+    },
+    {
+      "country": "FR",
+      "users": 20452,
+      "control_mean": 0.0878231695283205,
+      "treatment_mean": 0.10699748013180849,
+      "abs_diff": 0.019174310603487982,
+      "rel_lift": 0.21832861084915417,
+      "ci_low": 0.011053926888937533,
+      "ci_high": 0.02729469431803843,
+      "p_value": 3.8023312623121334e-06,
+      "significant_fdr": true
+    },
+    {
+      "country": "UK",
+      "users": 54125,
+      "control_mean": 0.08538478598358838,
+      "treatment_mean": 0.10232351963355621,
+      "abs_diff": 0.016938733649967827,
+      "rel_lift": 0.19838116890312968,
+      "ci_low": 0.012027210398668824,
+      "ci_high": 0.02185025690126683,
+      "p_value": 1.4141385218400107e-11,
+      "significant_fdr": true
+    },
+    {
+      "country": "DE",
+      "users": 23900,
+      "control_mean": 0.08658587547012118,
+      "treatment_mean": 0.10255550900712192,
+      "abs_diff": 0.015969633537000733,
+      "rel_lift": 0.18443693558900942,
+      "ci_low": 0.00855236651032237,
+      "ci_high": 0.023386900563679095,
+      "p_value": 2.4571523826790794e-05,
+      "significant_fdr": true
+    },
+    {
+      "country": "NL",
+      "users": 11983,
+      "control_mean": 0.08673641579480257,
+      "treatment_mean": 0.1026911012052171,
+      "abs_diff": 0.015954685410414532,
+      "rel_lift": 0.1839444858796041,
+      "ci_low": 0.005476639436613053,
+      "ci_high": 0.02643273138421601,
+      "p_value": 0.002874719260252251,
+      "significant_fdr": true
+    }
+  ],
+  "uplift_deciles": [
+    {
+      "decile": 1,
+      "predicted_uplift": 0.04613506723117305,
+      "observed_uplift": 0.01446131585421559,
+      "users": 4800.0
+    },
+    {
+      "decile": 2,
+      "predicted_uplift": 0.026569440724886612,
+      "observed_uplift": 0.03141741485123435,
+      "users": 4800.0
+    },
+    {
+      "decile": 3,
+      "predicted_uplift": 0.014061035812050076,
+      "observed_uplift": 0.014908706050984613,
+      "users": 4800.0
+    },
+    {
+      "decile": 4,
+      "predicted_uplift": 0.012986933522083419,
+      "observed_uplift": 0.01693258563516728,
+      "users": 4800.0
+    },
+    {
+      "decile": 5,
+      "predicted_uplift": 0.012411061331866197,
+      "observed_uplift": 0.015425626203268816,
+      "users": 4800.0
+    },
+    {
+      "decile": 6,
+      "predicted_uplift": 0.011571531391524609,
+      "observed_uplift": 0.022744717573503256,
+      "users": 4800.0
+    },
+    {
+      "decile": 7,
+      "predicted_uplift": 0.011059249962187332,
+      "observed_uplift": 0.02008055276859126,
+      "users": 4800.0
+    },
+    {
+      "decile": 8,
+      "predicted_uplift": 0.010941439741407584,
+      "observed_uplift": 0.013535739687055487,
+      "users": 4800.0
+    },
+    {
+      "decile": 9,
+      "predicted_uplift": 0.01052005032298611,
+      "observed_uplift": 0.0067658754307344665,
+      "users": 4800.0
+    },
+    {
+      "decile": 10,
+      "predicted_uplift": 0.00966488715654596,
+      "observed_uplift": 0.01783457184526703,
+      "users": 4800.0
+    }
+  ],
+  "uplift_top30_vs_bottom30": {
+    "top30_observed": 0.020262478918811517,
+    "bottom30_observed": 0.012712062321018994
+  },
+  "qini_coefficient": 0.045699685860957094,
+  "deciles_with_positive_uplift": 10
+}
